@@ -1,0 +1,874 @@
+body {
+    background-color: black;
+}
+
+.navbar {
+    background-color: black;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    padding-top: 20px;
+    padding-left: 80px;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    background-color: black;
+    color: white;
+}
+
+ul li {
+    color: rgb(247, 242, 242);
+    display: inline-block;
+    margin-right: 40px;
+    font-size: 20px;
+    padding-top: 45px;
+    padding-bottom: 30px;
+}
+
+ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.first-btn {
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+    border: 1px solid white;
+    height: 45px;
+}
+
+.second-btn {
+     border-radius: 20px;
+    color: white;
+    background-color: rgb(198, 41, 41);
+    border: 1px solid white;
+    height: 45px;
+}
+
+.arrow-circle {
+  background: white;       
+  color: #e63939;   
+  border-radius: 50%;      
+  width: 30px;      
+  height: 30px;
+  font-size: 18px;
+
+}
+
+.second-btn a {
+    color: white;
+    text-decoration: none;
+}
+
+/* slide section */
+
+
+    body, html {
+      height: 100%;
+      width: 100%;
+    
+    }
+
+    .slider {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      position: relative;
+      animation: slide 8s infinite;
+    }
+
+ .slider img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    /* animation */
+    @keyframes slide {
+      0%   { transform: translateX(0); }
+      25%  { transform: translateX(0); }
+      50%  { transform: translateX(-100%); }
+      75%  { transform: translateX(-100%); }
+      100% { transform: translateX(0); }
+    }
+
+     body {
+      margin: 0;
+      font-family: serif;
+      background: black;
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+
+    .brands {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .brand-box {
+      text-align: center;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      width: 220px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+      margin-bottom: 15px;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      max-width: 100%;
+      max-height: 100px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #0b0b0b;
+      color: rgb(253, 249, 249);
+      border: 1px solid white;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .franchise-section {
+      padding: 60px 10%;
+      background: #111;
+    }
+
+    .franchise-section h2 {
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .franchise-section p.sub {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 50px;
+    }
+
+    .franchise {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .franchise-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .franchise-text h3 {
+      color: red;
+      font-size: 18px;
+      letter-spacing: 2px;
+    }
+
+    .franchise-text h1 {
+      font-size: 28px;
+      margin: 10px 0;
+    }
+
+    .franchise-text p {
+      color: #ccc;
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    .franchise-text p i {
+      margin-right: 8px;
+      color: red;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin-top: 20px;
+      background: black;
+      color: white;
+      border-radius: 30px;
+      font-size: 14px;
+      text-decoration: none;
+      border: 1px solid white;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: red;
+      border-color: red;
+    }
+
+    .franchise-img {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .franchise-img img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    body {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Section Styling */
+.restaurant-section {
+  padding: 40px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Left Side Image */
+.restaurant-image {
+  flex: 1 1 500px;
+  padding: 10px;
+}
+
+.restaurant-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Right Side Content */
+.restaurant-content {
+  flex: 1 1 400px;
+  padding: 10px 20px;
+}
+
+.city-name {
+  color: #e53935;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.restaurant-content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.restaurant-content h1 span {
+  font-weight: bold;
+}
+
+.address,
+.phone {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background: #0c0c0c;
+  color: #fcf7f7;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+ body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+
+.text-section {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.city {
+  color: #e74c3c;
+  letter-spacing: 2px;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: serif;
+  background: #111;
+  color: #fff;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+
+.text-section {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.city {
+  color: #e74c3c;
+  letter-spacing: 2px;
+  font-size: 16px;
+}
+
+.title {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.title span {
+  font-weight: normal;
+}
+.address, .phone {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #bbb;
+}
+
+.address i, .phone i {
+  margin-right: 8px;
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #000;
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #444;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.image-section {
+  flex: 1;
+}
+
+.image-section img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+
+
+
+/* franchise-section  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+
+.franchise-section {
+  padding: 50px 20px;
+}
+
+.franchise-section h1 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.franchise-section h2 {
+  font-size: 30px;
+  margin: 10px 0 40px;
+}
+
+/* Container */
+.franchise-container {
+ display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Card */
+.franchise-card {
+  width: 330px;
+  background: black;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.franchise-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 2px solid #222;
+}
+
+.card-text {
+  padding: 15px 10px;
+}
+
+.franchise-card .city {
+  color: #d62828; /* Red */
+  font-size: 16px;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.franchise-card .brand {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.franchise-card .brand span {
+  font-weight: normal;
+}
+
+.franchise-card .address,
+.franchise-card .phone {
+  font-size: 14px;
+  margin: 6px 0;
+color: #ddd;
+}
+
+/* DHA styling */
+
+ .card-container {
+      display: flex;              
+      justify-content: space-around; 
+      flex-wrap: wrap;          
+      margin: 20px;
+    }
+    .card {
+      width: 300px;
+      background: #0b0b0b;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      height: 250px;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+      color: #d62828;
+      font-weight: lighter;
+    }
+    .card h4 {
+      margin: 5px 0;
+      color: #131212;
+    }
+    .card p {
+      font-size: 14px;
+      color: #0e0e0e;
+    }
+  
+    /* Lahore styling */
+
+    .restaurant-section {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+      overflow: auto;
+    }
+
+    .restaurant-card {
+      background: #111;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+      width: 350px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    }
+
+    .restaurant-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .restaurant-content {
+      padding: 20px;
+    }
+
+    .city {
+      color: #e63946;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .restaurant-name {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .restaurant-name span {
+      color: #fcf6f6;
+    }
+
+    .address, .phone {
+      font-size: 14px;
+      color: #f9f4f4;
+      margin: 5px 0;
+    }
+
+    /* Bure wala styling */
+
+     .restaurant-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+    }
+
+    .restaurant-card {
+      background: #111;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+      width: 400px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    }
+
+    .restaurant-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .restaurant-content {
+      padding: 20px;
+    }
+
+    .city {
+      color: #e63946;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .restaurant-name {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 5px 0 15px 0;
+    }
+
+    .restaurant-name span {
+      color: #fff;
+    }
+
+    .address, .phone {
+      font-size: 14px;
+      color: #bbb;
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    /* village franchise styling */
+
+     .franchise-section h2 {
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .franchise-section h3 {
+      text-align: center;
+      font-size: 26px;
+      font-weight: normal;
+      margin-bottom: 40px;
+    }
+
+    .franchise-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .franchise-image {
+      flex: 1 1 50%;
+    }
+
+    .franchise-image img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    }
+
+    .franchise-content {
+      flex: 1 1 40%;
+    }
+
+    .city {
+      color: #e63946;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .franchise-name {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .address, .phone {
+      font-size: 14px;
+      color: #bbb;
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+
+    .btn-green {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #28a745;
+      border-radius: 25px;
+      color: #fff;
+      font-size: 14px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .arrow-green {
+  background: white;       
+  color: #23a153;   
+  border-radius: 50%;      
+  width: 30px;      
+  height: 30px;
+  font-size: 18px;
+
+}
+
+  
+/* 6 cards styling */
+
+.wrap{
+    max-width: var(--maxw);
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .section-heading{
+    text-align:center;
+    color: #fff;
+    font-size: 40px;
+    letter-spacing: 1px;
+    margin: 0 0 36px 0;
+    line-height:1;
+    font-weight:700;
+  }
+
+  .cards-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: stretch;
+  }
+
+  .card{
+    background: white;
+    border-radius: 10px;
+    padding: 28px 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    min-height: 170px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+
+  .card .topline{
+    font-size:12px;
+    color: rgb(244, 28, 28);
+    letter-spacing:3px;
+    margin-bottom:12px;
+    text-transform:uppercase;
+  }
+
+  .card .pin{
+    font-size:30px;
+    margin-bottom:12px;
+  
+  }
+
+  .card .title{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:#010101;
+  }
+
+  .card .subtitle{
+    font-size:14px;
+    color: black;
+  }
+
+    /* footer styling */
+
+      footer {
+    background: #000;
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-container h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .footer-container p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bbb;
+  }
+ .footer-links a {
+    display: block;
+    color: #bbb;
+    font-size: 14px;
+    text-decoration: none;
+    margin-bottom: 8px;
+  }
+  .footer-links a:hover {
+    color: #fff;
+  }
+
+  .footer-contact p {
+    font-size: 14px;
+    margin: 6px 0;
+    color: #bbb;
+  }
+  .footer-contact strong {
+    color: #fff;
+  }
+
+  .social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+  }
+.app-buttons img {
+    height: 80px;
+    margin: 10px 5px 0 0;
+  }
+
+  .last {
+    display: inline-flex;
+    font-weight: bold;
+  
+  }
+
+  .last-p {
+    margin-right: 850px;
+    margin-top: 50px;
+  }
+
+  .last-para {
+    margin-top: 50px;
+  }
+
+
+  .fa-brands {
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    align-items: center;
+    padding-top: 5px;
+  }
+
+
+  

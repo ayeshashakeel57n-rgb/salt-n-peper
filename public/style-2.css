@@ -1,0 +1,203 @@
+/* About us styling */
+
+body {
+    background-color: black;
+}
+
+.navbar {
+    background-color: black;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    padding-top: 10px;
+    padding-left: 80px;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+}
+
+ul li {
+    color: white;
+    display: inline-block;
+    margin-right: 40px;
+    font-size: 20px;
+    padding-top: 45px;
+    padding-bottom: 30px;
+}
+
+ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.first-btn {
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+    border: 1px solid white;
+    height: 45px;
+}
+
+.second-btn {
+     border-radius: 20px;
+    color: white;
+    background-color: rgb(198, 41, 41);
+    border: 1px solid white;
+    height: 45px;
+}
+
+.arrow-circle {
+  background: white;       
+  color: #e63939;   
+  border-radius: 50%;      
+  width: 30px;      
+  height: 30px;
+  font-size: 18px;
+
+}
+
+.second-btn a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Introduction */
+
+.info {
+    font-family: serif;
+    text-align: center;
+    color: white;
+    padding-top: 20px;
+}
+
+.first-para {
+    color: white;
+    text-align: center;
+    word-spacing: 5px;
+    padding-top: 10px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+.rest {
+    font-family: serif;
+    text-align: center;
+    color: white;
+    padding-top: 20px;
+}
+
+.second-para {
+     color: white;
+    text-align: center;
+    word-spacing: 5px;
+    padding-top: 10px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+/* left side text styling */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html,body {
+  height: 100%;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #000; 
+  color: #ddd;
+}
+
+.wrap{
+  max-width: 1200px;
+  margin: 40px auto;
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.left{
+  width: 48%;
+  padding-right: 10px;
+}
+
+.brand{
+  font-weight: 700px;
+  color: #fff;
+  margin-bottom: 18px;
+  display:flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.brand .stylish{
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 48px;
+  letter-spacing: 1px;
+  color: #fff;
+  text-shadow: 0 0 0 rgba(0,0,0,0.0);
+  display: inline-block;
+}
+
+.brand .small{
+  font-size: 30px;
+  color: #fff;
+  opacity: 0.95;
+}
+
+.description{
+  line-height: 1.65;
+  color: #cfcfcf;
+  font-size: 15px;
+  background: transparent;
+  max-width: 85%;
+  margin-top: 6px;
+}
+
+.right{
+  width: 52%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.photo-card{
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo{
+  width: 100%;
+  height: 380px;         
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+/* village styling */
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.section img {
+  width: 400px;
+  height: auto;
+  flex-shrink: 0;
+}
